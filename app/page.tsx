@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 
 function getDayNumber(): number {
-  const startDate = new Date("2026-01-18T00:00:00-05:00"); // Day 1 start in EST
+  const startDate = new Date("2026-06-18T00:00:00-04:00"); // Day 1 start in EST
   const now = new Date();
 
   // Convert current time to EST
